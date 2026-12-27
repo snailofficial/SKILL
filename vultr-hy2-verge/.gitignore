@@ -1,0 +1,8 @@
+*.yaml
+*.yml
+*.key
+*.pem
+*.crt
+.env*
+*.zip
+*.log

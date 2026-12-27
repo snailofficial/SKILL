@@ -1,0 +1,19 @@
+{
+  "name": "vultr-hy2-verge",
+  "version": "1.0.2",
+  "description": "Vultr Hysteria 2 setup and troubleshooting with Xshell and Clash Verge",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Vultr HY2 + Clash Verge",
+    "shortDescription": "Windows 个人 VPS 部署与测速指南",
+    "longDescription": "用中文逐步指导用户通过 Xshell 配置 Ubuntu 和 Hysteria 2，生成独立的 Clash Verge 配置，验证连接并排查上传速度和延迟。",
+    "developerName": "Personal",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/icon.svg"
+  },
+  "author": {
+    "name": "Personal"
+  }
+}
